@@ -91,4 +91,5 @@ plt.setp(ax6.xaxis.get_majorticklabels(), rotation=45, ha='right')
 ax6.set_ylim(55, 90)
 
 plt.tight_layout(h_pad=4)
+plt.savefig("assets/drug_response_chart.png", dpi=120)
 plt.show()

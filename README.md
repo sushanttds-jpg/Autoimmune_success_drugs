@@ -1,20 +1,33 @@
-# Autoimmune Medicine Response Analysis 🧬📊
+# Autoimmune Medicine Success Rates (first version)
 
-A Python visualization exploring treatment response rates across drug classifications (Biologics, JAK Inhibitors, Traditional DMARDs, Corticosteroids).
+My first version of a six-panel Matplotlib chart comparing reported success rates of 20 medicines used for autoimmune conditions, grouped by drug class (DMARDs, biologics, JAK inhibitors, corticosteroids, immunosuppressants, antimalarials).
 
-> **Note on Portfolio Organization:** This exploratory investigation is archived and superseded by the comprehensive [Global Autoimmune Disease Analysis Dashboard](https://github.com/sushanttds-jpg/Global-Autoimmune-Disease-Analysis-Dashboard).
+> The cleaner, maintained version is [autoimmune_medicine_and_successrate](https://github.com/sushanttds-jpg/autoimmune_medicine_and_successrate). It uses the same 20 medicines and figures. This repo is kept as the earlier draft.
 
-## 📊 Visualization
+![Drug success rate charts](assets/drug_response_chart.png)
 
-![Drug Response Rates](assets/drug_response_chart.png)
+## What it shows
 
-## Features
-- **Categorical Comparison:** Average response rates across Biologics, JAK Inhibitors, and DMARDs.
-- **Distribution Analysis:** Box plots and variance across therapeutic classes.
-- **Classification Share:** Distribution of medications across mechanism-of-action types.
+1. Success rate of each medicine
+2. Medicines sorted by success rate
+3. Share of medicines in each drug class (pie)
+4. Spread of success rates within each class (box plot)
+5. All medicines as a scatter
+6. Average success rate per class
 
-## Setup & Execution
+## About the data
+
+The success rates are approximate figures typed into the script for practice. They are not from one cited clinical source, they mix different conditions and different trial definitions of "success", and they should not be used for any medical decision.
+
+## How to run
+
 ```bash
 pip install matplotlib numpy
 python autoimmune_drugs.py
 ```
+
+The chart opens in a window and is saved to `assets/drug_response_chart.png`.
+
+## What I practised
+
+Grouping data with `defaultdict`, and laying out several Matplotlib chart types (bar, line, pie, box, scatter) in one figure with `subplot`.
