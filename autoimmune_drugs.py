@@ -1,6 +1,7 @@
+from collections import defaultdict
+
 import matplotlib.pyplot as plt
 import numpy as np
-from collections import defaultdict
 
 # Data for medicines for autoimmune diseases with effectiveness rates (%)
 medicines = [
@@ -68,7 +69,7 @@ ax3.set_title("Distribution by Category")
 # 4. Box Plot - Distribution by Category
 ax4 = plt.subplot(2, 3, 4)
 box_data = [category_data[cat] for cat in categories]
-ax4.boxplot(box_data, tick_labels=categories, patch_artist=True, boxprops=dict(facecolor='lightgray'))
+ax4.boxplot(box_data, tick_labels=categories, patch_artist=True, boxprops={'facecolor': 'lightgray'})
 ax4.set_ylabel("Success Rate (%)")
 ax4.set_title("Success Rate by Category")
 plt.setp(ax4.xaxis.get_majorticklabels(), rotation=45, ha='right')
