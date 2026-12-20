@@ -45,7 +45,7 @@ ax1 = plt.subplot(2, 3, 1)
 ax1.barh(medicine_names, success_rates, color='steelblue')
 ax1.set_xlabel("Success Rate (%)")
 ax1.set_title("Medicine Success Rates")
-ax1.set_xlim(50, 95)
+ax1.set_xlim(0, 100)
 
 # 2. Line Graph - Success Rate Trend
 ax2 = plt.subplot(2, 3, 2)
@@ -76,10 +76,10 @@ plt.setp(ax4.xaxis.get_majorticklabels(), rotation=45, ha='right')
 
 # 5. Scatter Plot - Success Rate
 ax5 = plt.subplot(2, 3, 5)
-ax5.scatter(range(len(medicines)), success_rates, s=100, color='darkorange', alpha=0.7, edgecolors='black')
-ax5.set_xlabel("Medicine Index")
-ax5.set_ylabel("Success Rate (%)")
-ax5.set_title("Success Rate Distribution")
+ax5.hist(success_rates, bins=range(55, 95, 5), color='darkorange', edgecolor='black')
+ax5.set_xlabel("Success Rate (%)")
+ax5.set_ylabel("Number of medicines")
+ax5.set_title("How many medicines at each success rate")
 
 # 6. Bar Chart - Average Success Rate
 ax6 = plt.subplot(2, 3, 6)
@@ -88,7 +88,7 @@ ax6.bar(categories, avg_rates, color='forestgreen')
 ax6.set_ylabel("Average Success Rate (%)")
 ax6.set_title("Average Rate by Category")
 plt.setp(ax6.xaxis.get_majorticklabels(), rotation=45, ha='right')
-ax6.set_ylim(55, 90)
+ax6.set_ylim(0, 100)
 
 plt.tight_layout(h_pad=4)
 plt.savefig("assets/drug_response_chart.png", dpi=120)
