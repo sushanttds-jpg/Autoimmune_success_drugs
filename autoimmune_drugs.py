@@ -57,7 +57,7 @@ ax2.plot(range(len(sorted_names)), sorted_rates, marker='o', color='firebrick', 
 ax2.set_xticks(range(0, len(sorted_names), 2))
 ax2.set_xticklabels([sorted_names[i] for i in range(0, len(sorted_names), 2)], rotation=45, ha='right')
 ax2.set_ylabel("Success Rate (%)")
-ax2.set_title("Success Rate Trend (Sorted)")
+ax2.set_title("Medicines ranked by success rate (not a time trend)")
 
 # 3. Pie Chart - Category Distribution
 ax3 = plt.subplot(2, 3, 3)
