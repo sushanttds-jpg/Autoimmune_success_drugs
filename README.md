@@ -12,7 +12,7 @@ My first version of a six-panel Matplotlib chart comparing reported success rate
 2. Medicines sorted by success rate
 3. Share of medicines in each drug class (pie)
 4. Spread of success rates within each class (box plot)
-5. All medicines as a scatter
+5. How many medicines fall at each success rate (histogram)
 6. Average success rate per class
 
 ## About the data
@@ -30,4 +30,4 @@ The chart opens in a window and is saved to `assets/drug_response_chart.png`.
 
 ## What I practised
 
-Grouping data with `defaultdict`, and laying out several Matplotlib chart types (bar, line, pie, box, scatter) in one figure with `subplot`.
+Grouping data with `defaultdict`, and laying out several Matplotlib chart types (bar, line, pie, box, histogram) in one figure with `subplot`.
