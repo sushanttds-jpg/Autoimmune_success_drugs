@@ -1,4 +1,5 @@
 from collections import defaultdict
+from pathlib import Path
 
 import matplotlib.pyplot as plt
 import numpy as np
@@ -47,7 +48,7 @@ ax1.set_xlabel("Success Rate (%)")
 ax1.set_title("Medicine Success Rates")
 ax1.set_xlim(0, 100)
 
-# 2. Line Graph - Success Rate Trend
+# 2. Line Graph - Medicines ranked by success rate
 ax2 = plt.subplot(2, 3, 2)
 sorted_meds = sorted(medicines, key=lambda x: x["success_rate"])
 sorted_names = [m["name"] for m in sorted_meds]
@@ -74,7 +75,7 @@ ax4.set_ylabel("Success Rate (%)")
 ax4.set_title("Success Rate by Category")
 plt.setp(ax4.xaxis.get_majorticklabels(), rotation=45, ha='right')
 
-# 5. Scatter Plot - Success Rate
+# 5. Histogram - Success Rate
 ax5 = plt.subplot(2, 3, 5)
 ax5.hist(success_rates, bins=range(55, 95, 5), color='darkorange', edgecolor='black')
 ax5.set_xlabel("Success Rate (%)")
@@ -91,5 +92,5 @@ plt.setp(ax6.xaxis.get_majorticklabels(), rotation=45, ha='right')
 ax6.set_ylim(0, 100)
 
 plt.tight_layout(h_pad=4)
-plt.savefig("assets/drug_response_chart.png", dpi=120)
+plt.savefig(Path(__file__).resolve().parent / "assets" / "drug_response_chart.png", dpi=120)
 plt.show()
