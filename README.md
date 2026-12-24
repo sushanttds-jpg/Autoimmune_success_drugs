@@ -1,5 +1,7 @@
 # Autoimmune Medicine Success Rates (first version)
 
+[![CI](https://github.com/sushanttds-jpg/Autoimmune_success_drugs/actions/workflows/ci.yml/badge.svg)](https://github.com/sushanttds-jpg/Autoimmune_success_drugs/actions)
+
 My first version of a six-panel Matplotlib chart comparing reported success rates of 20 medicines used for autoimmune conditions, grouped by drug class (DMARDs, biologics, JAK inhibitors, corticosteroids, immunosuppressants, antimalarials).
 
 > The cleaner, maintained version is [autoimmune_medicine_and_successrate](https://github.com/sushanttds-jpg/autoimmune_medicine_and_successrate). It uses the same 20 medicines and figures. This repo is kept as the earlier draft.
@@ -22,7 +24,7 @@ The success rates are approximate figures typed into the script for practice. Th
 ## How to run
 
 ```bash
-pip install matplotlib numpy
+pip install -r requirements.txt
 python autoimmune_drugs.py
 ```
 
